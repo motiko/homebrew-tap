@@ -1,6 +1,6 @@
 cask "glucobar" do
-  version "0.4.2"
-  sha256 "c825961a25ee123351a3b11a964f157168d59cdd4aabbc9dd3b9cf2b25a56a24"
+  version "0.5.0"
+  sha256 "952b5316771545b47b36d732a12f8d2b2365e6ab3374438f6e7b089d4a62fe01"
 
   url "https://github.com/motiko/glucobar/releases/download/v#{version}/GlucoBar-#{version}.zip"
   name "GlucoBar"
